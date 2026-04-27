@@ -1,0 +1,44 @@
+      body {
+        font-family: Arial;
+        background: #f5f5f5;
+        padding: 20px;
+        background-color: rgb(69, 65, 65);
+      }
+      .container {
+        background: #fff;
+        max-width: 850px;
+        margin: auto;
+        padding: 20px;
+        border-radius: 12px;
+        box-shadow: 6px 8px 8px #8c8b8b;
+      }
+      h2 {
+        text-align: center;
+      }
+      input,
+      select {
+        width: 100%;
+        padding: 10px;
+        margin: 8px 0;
+      }
+      .inputdata {
+        width: 97%;
+      }
+      button {
+        padding: 10px 15px;
+        background: #4caf50;
+        color: white;
+        border: none;
+        border-radius: 6px;
+        cursor: pointer;
+      }
+      pre {
+        background: #eee;
+        padding: 15px;
+        border-radius: 8px;
+        white-space: pre-wrap;
+      }
+      h6{
+        color: #979595;
+        text-align: center;
+      }

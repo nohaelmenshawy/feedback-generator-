@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Smart Feedback Generator</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <div style="display: flex; gap: 30px; align-items: flex-start">
+      <!-- LEFT (FORM) -->
+      <div style="flex: 1">
+        <div class="container">
+          <h2>🎓 Smart Feedback Generator</h2>
+
+          <input id="tutorname" class="inputdata" placeholder="Tutor Name" />
+          <input
+            id="studentname"
+            class="inputdata"
+            placeholder="Student Name"
+          />
+
+          <select id="title">
+            <option value="Miss">Miss</option>
+            <option value="Mr">Mr</option>
+          </select>
+
+          <select id="level">
+            <option value="">Level</option>
+            <option value="excellent">Excellent</option>
+            <option value="average">Average</option>
+            <option value="weak">Weak</option>
+          </select>
+
+          <select id="homework">
+            <option value="">Homework</option>
+            <option value="full">full</option>
+            <option value="partial">partial</option>
+            <option value="missing">missing</option>
+          </select>
+
+          <select id="presentation">
+            <option value="">Presentation (optional)</option>
+            <option value="pres_full">✅ Full — covered everything</option>
+            <option value="pres_partial">
+              ⚠️ Partial — incomplete or off-topic
+            </option>
+            <option value="pres_none">❌ Not done at all</option>
+          </select>
+
+          <select id="overallProgress">
+            <option value="">
+              Overall Progress across 12 Sessions (optional)
+            </option>
+            <option value="prog_excellent">🌟 Excellent throughout</option>
+            <option value="prog_improved">📈 Improved</option>
+            <option value="prog_declined">📉 Declined</option>
+            <option value="prog_average">➡️ Average</option>
+            <option value="prog_weak">😔 Weak</option>
+          </select>
+
+          <select id="contentType">
+            <option value="">Content Type</option>
+            <option value="coding">Coding</option>
+            <option value="design">Design</option>
+            <option value="game">Game Development</option>
+            <option value="mobile">Mobile App</option>
+            <option value="scratch">Scratch</option>
+            <option value="web">Web Development</option>
+            <option value="ai">Artificial Intelligence</option>
+            <option value="ml">Machile Learning</option>
+          </select>
+
+          <details style="margin: 8px 0">
+            <summary style="cursor: pointer; font-weight: bold; padding: 8px">
+              📋 Session Notes
+            </summary>
+
+            <div
+              style="display: grid; grid-template-columns: 1fr 1fr; gap: 6px"
+            >
+              <input id="s1" placeholder="Session 1 note" />
+              <input id="s2" placeholder="Session 2 note" />
+              <input id="s3" placeholder="Session 3 note" />
+              <input id="s4" placeholder="Session 4 note" />
+              <input id="s5" placeholder="Session 5 note" />
+              <input id="s6" placeholder="Session 6 note" />
+              <input id="s7" placeholder="Session 7 note" />
+              <input id="s8" placeholder="Session 8 note" />
+              <input id="s9" placeholder="Session 9 note" />
+              <input id="s10" placeholder="Session 10 note" />
+              <input id="s11" placeholder="Session 11 note" />
+              <input id="s12" placeholder="Session 12 note" />
+            </div>
+          </details>
+
+          <button onclick="generate()">Generate</button>
+        </div>
+        <h6>eng/noha elmenshawy✨💌</h6>
+      </div>
+
+      <!-- RIGHT (RESULT) -->
+      <div style="flex: 1">
+        <div
+          style="
+            position: relative;
+            padding: 15px;
+            border-radius: 10px;
+            min-height: 300px;
+          "
+        >
+          <div id="result"></div>
+
+          <span
+            id="copyIcon"
+            style="
+              position: absolute;
+              top: 5px;
+              right: 5px;
+              cursor: pointer;
+              font-size: 16px;
+              display: none;
+            "
+          >
+            ⧉
+          </span>
+        </div>
+      </div>
+    </div>
+
+    <script src="index.js"></script>
+  </body>
+</html>
